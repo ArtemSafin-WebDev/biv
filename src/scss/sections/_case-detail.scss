@@ -89,8 +89,7 @@
     width: fit-content;
     border: 1px solid #0084bf;
     border-radius: 2rem;
-    padding: 0.8rem 1rem;
-    padding-top: 0.4rem;
+    padding: 0.3rem 1rem 0.9rem;
     font-size: 2rem;
     font-style: normal;
     font-weight: 400;
@@ -101,8 +100,7 @@
 
     @include desktop {
       grid-column: 1 / 2;
-      padding: 0.8rem 1rem;
-      padding-top: 0.5rem;
+      padding: 0.4rem 1rem 0.9rem;
       font-size: 1.8rem;
       line-height: 94%;
       letter-spacing: -0.036rem;

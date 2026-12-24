@@ -4,6 +4,9 @@
   font-weight: normal;
   font-style: normal;
   font-display: swap;
+  // Center the cap-height box within the line while preserving the total ascent and descent.
+  ascent-override: 102.6%;
+  descent-override: 32.6%;
 }
 
 @font-face {

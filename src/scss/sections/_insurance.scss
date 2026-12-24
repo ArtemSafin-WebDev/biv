@@ -39,8 +39,7 @@
   .insurance-control__label {
     display: inline-block;
     text-decoration: inherit;
-    // The visible glyphs sit below the middle of the Pragmatica line box.
-    translate: 0 -0.15em;
+    translate: 0 -0.075em;
   }
 
   .insurance-heading {
@@ -226,6 +225,10 @@
 
     h1 {
       width: 100%;
+    }
+
+    .insurance-control__label {
+      translate: none;
     }
 
     @include tablet {
@@ -724,8 +727,7 @@
       gap: 0.4rem;
 
       .insurance-pill {
-        padding-block: 0.5rem 0.7rem;
-        padding-inline: 1.2rem;
+        padding: 0.6rem 1.2rem;
         font-size: 1.2rem;
       }
     }
