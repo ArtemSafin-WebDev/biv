@@ -17,6 +17,7 @@ import careerOffices from "./career-offices";
 import careerBlog from "./career-blog";
 import careerStories from "./career-stories";
 import careerVacancies from "./career-vacancies";
+import insurance from "./insurance";
 
 export default function sections() {
   intro();
@@ -38,4 +39,5 @@ export default function sections() {
   careerInterview();
   careerOffices();
   careerBlog();
+  insurance();
 }

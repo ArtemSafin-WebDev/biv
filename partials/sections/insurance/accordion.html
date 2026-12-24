@@ -1,0 +1,37 @@
+<section class="insurance-accordion" id="{{id}}" aria-labelledby="{{id}}-title">
+    <div class="container insurance-accordion__layout">
+        <h2 class="insurance-heading" id="{{id}}-title">{{title}}</h2>
+        <span class="insurance-number insurance-accordion__number" aria-hidden="true">{{number}}</span>
+        <div class="insurance-accordion__list">
+            {{#each items}}
+                <div class="insurance-accordion__item">
+                    <button class="insurance-accordion__button" type="button"
+                        aria-expanded="false" aria-controls="{{../id}}-panel-{{@index}}">
+                        {{title}}
+                        <svg class="insurance-accordion__arrow" aria-hidden="true"><use href="#insurance/insurance-accordion-arrow"></use></svg>
+                        <svg class="insurance-accordion__close" aria-hidden="true"><use href="#insurance/insurance-accordion-close"></use></svg>
+                    </button>
+                    <div class="insurance-accordion__dropdown" id="{{../id}}-panel-{{@index}}" inert>
+                        <div class="insurance-accordion__inner">
+                            <div class="insurance-accordion__content">
+                                {{#if description}}<p>{{description}}</p>{{/if}}
+                                {{#each sections}}
+                                    <div>
+                                        <h3>{{title}}</h3>
+                                        <p>{{text}}</p>
+                                    </div>
+                                {{/each}}
+                                <div>
+                                    <h3>Инструменты</h3>
+                                    <ul>
+                                        {{#each tools}}<li>{{this}}</li>{{/each}}
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {{/each}}
+        </div>
+    </div>
+</section>

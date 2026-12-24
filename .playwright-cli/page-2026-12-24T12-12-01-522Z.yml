@@ -1,0 +1,517 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: "#"
+      - button "Открыть меню" [ref=e6] [cursor=pointer]
+  - main [ref=e10]:
+    - region "Ускоряем рост страховых компаний через технологии" [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]: "01"
+        - generic [ref=e14]:
+          - img [ref=e15]
+          - heading "Ускоряем рост страховых компаний через технологии" [level=1] [ref=e17]
+          - link "Узнать больше" [ref=e18] [cursor=pointer]:
+            - /url: "#insurance-types"
+            - generic [ref=e19]: Узнать больше
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - img [ref=e22]
+            - generic [ref=e24]:
+              - paragraph [ref=e25]: 16+
+              - generic [ref=e26]: лет опыта работы в страховании
+          - listitem [ref=e27]:
+            - img [ref=e28]
+            - generic [ref=e30]:
+              - paragraph [ref=e31]: 90%
+              - generic [ref=e32]: клиентов довольны (NPS, CSAT и др.)
+        - navigation "На странице" [ref=e33]:
+          - link "Направления" [ref=e34] [cursor=pointer]:
+            - /url: "#insurance-directions"
+            - text: Направления
+            - img [ref=e35]
+          - link "Наш опыт" [ref=e37] [cursor=pointer]:
+            - /url: "#insurance-portfolio"
+            - text: Наш опыт
+            - img [ref=e38]
+          - link "Команда" [ref=e40] [cursor=pointer]:
+            - /url: "#insurance-team"
+            - text: Команда
+            - img [ref=e41]
+    - region "Типы страхования" [ref=e43]:
+      - generic [ref=e44]:
+        - heading "Типы страхования" [level=2] [ref=e45]
+        - generic [ref=e46]: "02"
+        - generic [ref=e47]:
+          - tablist "Типы страхования" [ref=e48]:
+            - tab "Общее страхование" [selected] [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: Общее страхование
+            - tab "Страхование жизни" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52]: Страхование жизни
+          - tabpanel "Общее страхование" [ref=e53]:
+            - generic [ref=e54]:
+              - tablist "Общее страхование" [ref=e55]:
+                - tab "Автострахование" [selected] [ref=e56] [cursor=pointer]:
+                  - generic [ref=e57]: Автострахование
+                  - img [ref=e58]
+                  - img [ref=e60]
+                - tab "Ипотечное страхование" [ref=e62] [cursor=pointer]:
+                  - generic [ref=e63]: Ипотечное страхование
+                  - img [ref=e64]
+                  - img [ref=e66]
+                - tab "Медицинское страхование (ДМС)" [ref=e68] [cursor=pointer]:
+                  - generic [ref=e69]: Медицинское страхование (ДМС)
+                  - img [ref=e70]
+                  - img [ref=e72]
+                - tab "Страхование от несчастных случаев" [ref=e74] [cursor=pointer]:
+                  - generic [ref=e75]: Страхование от несчастных случаев
+                  - img [ref=e76]
+                  - img [ref=e78]
+                - tab "Страхование путешественников" [ref=e80] [cursor=pointer]:
+                  - generic [ref=e81]: Страхование путешественников
+                  - img [ref=e82]
+                  - img [ref=e84]
+                - tab "Страхование имущества" [ref=e86] [cursor=pointer]:
+                  - generic [ref=e87]: Страхование имущества
+                  - img [ref=e88]
+                  - img [ref=e90]
+                - tab "Страхование транспорта" [ref=e92] [cursor=pointer]:
+                  - generic [ref=e93]: Страхование транспорта
+                  - img [ref=e94]
+                  - img [ref=e96]
+                - tab "Страхование грузов" [ref=e98] [cursor=pointer]:
+                  - generic [ref=e99]: Страхование грузов
+                  - img [ref=e100]
+                  - img [ref=e102]
+                - tab "Ответственность и финансовые риски" [ref=e104] [cursor=pointer]:
+                  - generic [ref=e105]: Ответственность и финансовые риски
+                  - img [ref=e106]
+                  - img [ref=e108]
+              - tabpanel "Автострахование" [ref=e110]:
+                - generic [ref=e112]:
+                  - img [ref=e113]
+                  - generic [ref=e115]:
+                    - heading "Автострахование" [level=3] [ref=e116]
+                    - tablist "Автострахование" [ref=e117]:
+                      - tab "ОСАГО" [ref=e118] [cursor=pointer]
+                      - tab "Каско" [selected] [ref=e119] [cursor=pointer]
+                      - tab "еОСАГО" [ref=e120] [cursor=pointer]
+                      - tab "Парковое еОСАГО для ЮЛ" [ref=e121] [cursor=pointer]
+                      - tab "Зелёная карта" [ref=e122] [cursor=pointer]
+                      - tab "GAP-страхование" [ref=e123] [cursor=pointer]
+                      - tab "Помощь на дорогах" [ref=e124] [cursor=pointer]
+                    - tabpanel "Каско" [ref=e125]: "Разрабатываем сервисы автострахования: от расчёта стоимости и сравнения предложений до оформления ОСАГО и каско онлайн. Создаём удобные интерфейсы и интеграции со страховыми компаниями, автоматизируем выпуск полисов."
+    - generic [ref=e127]:
+      - list [ref=e128]:
+        - listitem [ref=e129]:
+          - img [ref=e130]
+          - text: Банкострахование
+        - listitem [ref=e132]:
+          - img [ref=e133]
+          - text: Автострахование
+        - listitem [ref=e135]:
+          - img [ref=e136]
+          - text: Пенсионное страхование
+        - listitem [ref=e138]:
+          - img [ref=e139]
+          - text: Имущественное страхование
+        - listitem [ref=e141]:
+          - img [ref=e142]
+          - text: Страхование гражданской ответственности
+      - list [ref=e144]:
+        - listitem [ref=e145]:
+          - img [ref=e146]
+          - text: Банкострахование
+        - listitem [ref=e148]:
+          - img [ref=e149]
+          - text: Автострахование
+        - listitem [ref=e151]:
+          - img [ref=e152]
+          - text: Пенсионное страхование
+        - listitem [ref=e154]:
+          - img [ref=e155]
+          - text: Имущественное страхование
+        - listitem [ref=e157]:
+          - img [ref=e158]
+          - text: Страхование гражданской ответственности
+    - region "Ядро страховой платформы (Core Insurance System)" [ref=e160]:
+      - generic [ref=e161]:
+        - heading "Ядро страховой платформы (Core Insurance System)" [level=2] [ref=e162]
+        - generic [ref=e164]:
+          - article [ref=e166]:
+            - generic [ref=e167]: "01"
+            - generic [ref=e168]:
+              - heading "Администрирование полисов" [level=3] [ref=e169]
+              - generic [ref=e170]:
+                - paragraph [ref=e171]: "КАСКО/ОСАГО: Развитие модуля страховых продуктов, справочников и журналов страхового учёта. Файловый адаптер по обработке реестров страхового учёта."
+                - paragraph [ref=e172]: Отображение информации о полисах по продуктам в ЛК и мобильных приложениях, в том числе для застрахованного лица. Самостоятельное внесение изменений в полис КАСКО.
+                - paragraph [ref=e173]: Замена планов и застрахованных, прикрепление и открепление по ДМС, управление застрахованными по НС, отображение полисов для продуктов ДКС.
+                - paragraph [ref=e174]: "Разработка «Мастер-полиса» — платформы для быстрой выдачи полисов. Автоматическое формирование полиса и отправка на email клиента. Интеграция систем: сайт, ССО, СтК, AdInsure, ECM."
+                - paragraph [ref=e175]:
+                  - strong [ref=e176]: "СОГЛАСИЕ:"
+                  - text: ЛК СКК.
+              - list [ref=e177]:
+                - listitem [ref=e178]:
+                  - generic [ref=e179]: Product Factory
+          - generic:
+            - article:
+              - generic: "02"
+              - generic:
+                - heading "Андеррайтинг и тарификация" [level=3]
+                - generic:
+                  - paragraph:
+                    - strong: "СБС:"
+                    - text: Автоматизация процессов для сокращения времени. Доработки по СПР и тарификации для продукта «ВЗР СБОЛ» котировки.
+                  - paragraph: ДМС ЮЛ
+                - list:
+                  - listitem:
+                    - generic: Rule Engine (движок правил)
+                  - listitem:
+                    - generic: Внешние источники данных No-code конфигурация
+          - generic:
+            - article:
+              - generic: "03"
+              - generic:
+                - heading "Урегулирование убытков" [level=3]
+                - generic:
+                  - paragraph: Единый процесс от регистрации заявления до принятия решения. Специалисты могут проверять документы и отслеживать ход рассмотрения в одном рабочем пространстве.
+                - list:
+                  - listitem:
+                    - generic: Личный кабинет
+                  - listitem:
+                    - generic: Документооборот
+        - generic [ref=e180]: "03"
+        - generic [ref=e181]:
+          - button "Предыдущий слайд" [disabled] [ref=e182]:
+            - img [ref=e183]
+          - button "Следующий слайд" [ref=e185] [cursor=pointer]:
+            - img [ref=e186]
+    - region "Направления" [ref=e188]:
+      - generic [ref=e189]:
+        - heading "Направления" [level=2] [ref=e190]
+        - generic [ref=e191]: "04"
+        - generic [ref=e192]:
+          - generic [ref=e193]:
+            - button "Ускорение разработки и вывода страховых продуктов на рынок (Time-to-Market)" [ref=e194] [cursor=pointer]:
+              - text: Ускорение разработки и вывода страховых продуктов на рынок (Time-to-Market)
+              - img [ref=e195]
+            - generic [ref=e197]:
+              - paragraph [ref=e198]: Настраиваем новые программы страхования и выводим их в цифровые каналы продаж.
+              - generic [ref=e199]:
+                - heading "Инструменты" [level=3] [ref=e200]
+                - list [ref=e201]:
+                  - listitem [ref=e202]: Конструктор страховых продуктов
+                  - listitem [ref=e203]: Настройка тарифов и правил
+          - generic [ref=e204]:
+            - button "Embedded Insurance и интеграция с экосистемами" [ref=e205] [cursor=pointer]:
+              - text: Embedded Insurance и интеграция с экосистемами
+              - img [ref=e206]
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - heading "Бизнес-задача" [level=3] [ref=e210]
+                - paragraph [ref=e211]: Диверсифицировать каналы сбыта и снизить стоимость привлечения клиента за счёт встраивания страхового продукта в CJM пользователя
+              - generic [ref=e212]:
+                - heading "Что это даёт бизнесу" [level=3] [ref=e213]
+                - paragraph [ref=e214]: Превращение внешних цифровых платформ в предсказуемый канал продаж с высокой конверсией
+              - generic [ref=e215]:
+                - heading "Инструменты" [level=3] [ref=e216]
+                - list [ref=e217]:
+                  - listitem [ref=e218]: Универсальная платформа с единым API
+                  - listitem [ref=e219]: Гибкий движок расчёта тарифов и комиссий
+                  - listitem [ref=e220]: SDK и виджеты для бесшовной интеграции в партнёрские интерфейсы
+                  - listitem [ref=e221]: Минимальный time-to-live внедряемых решений
+          - generic [ref=e222]:
+            - button "Автоматизация операционных процессов" [ref=e223] [cursor=pointer]:
+              - text: Автоматизация операционных процессов
+              - img [ref=e224]
+            - generic [ref=e226]:
+              - paragraph [ref=e227]: Переводим повторяющиеся операции в цифровые процессы и помогаем сотрудникам быстрее обрабатывать заявки.
+              - generic [ref=e228]:
+                - heading "Инструменты" [level=3] [ref=e229]
+                - list [ref=e230]:
+                  - listitem [ref=e231]: Маршрутизация заявок
+                  - listitem [ref=e232]: Электронный документооборот
+          - generic [ref=e233]:
+            - button "Единая цифровая среда взаимодействия с клиентом" [ref=e234] [cursor=pointer]:
+              - text: Единая цифровая среда взаимодействия с клиентом
+              - img [ref=e235]
+            - generic [ref=e237]:
+              - paragraph [ref=e238]: Объединяем оформление, продление и сопровождение полисов в личном кабинете клиента.
+              - generic [ref=e239]:
+                - heading "Инструменты" [level=3] [ref=e240]
+                - list [ref=e241]:
+                  - listitem [ref=e242]: Личный кабинет
+                  - listitem [ref=e243]: Уведомления
+          - generic [ref=e244]:
+            - button "Технологический суверенитет и Compliance-by-Design" [ref=e245] [cursor=pointer]:
+              - text: Технологический суверенитет и Compliance-by-Design
+              - img [ref=e246]
+            - generic [ref=e248]:
+              - paragraph [ref=e249]: Помогаем планировать нагрузку, управлять доступом и соблюдать требования к обработке данных.
+              - generic [ref=e250]:
+                - heading "Инструменты" [level=3] [ref=e251]
+                - list [ref=e252]:
+                  - listitem [ref=e253]: Аудит операций
+                  - listitem [ref=e254]: Управление доступами
+    - region "Портфолио" [ref=e255]:
+      - generic [ref=e256]:
+        - generic [ref=e257]:
+          - heading "Портфолио" [level=2] [ref=e258]
+          - link "Больше проектов" [ref=e259] [cursor=pointer]:
+            - /url: /cases-catalog.html
+            - generic [ref=e260]: Больше проектов
+        - list [ref=e261]:
+          - listitem [ref=e262]:
+            - article [ref=e263]:
+              - img [ref=e264]
+              - generic [ref=e266]:
+                - generic [ref=e267]: "01"
+                - img [ref=e268]
+              - generic [ref=e270]:
+                - heading "СберСтрахование" [level=3] [ref=e271]
+                - paragraph [ref=e272]: Личный кабинет для юридических лиц (ЛК ЮЛ) для СберСтрахования
+          - listitem [ref=e273]:
+            - article [ref=e274]:
+              - generic [ref=e276]: "02"
+              - generic [ref=e277]:
+                - heading "Зетта" [level=3] [ref=e278]
+                - paragraph [ref=e279]: Корпоративный портал для СК Зетта
+        - generic [ref=e280]: "05"
+    - region "Команда по страхованию" [ref=e281]:
+      - generic [ref=e282]:
+        - heading "Команда по страхованию" [level=2] [ref=e283]:
+          - text: Команда
+          - text: по страхованию
+        - generic [ref=e285]:
+          - article [ref=e287]:
+            - generic [ref=e288]:
+              - generic [ref=e289]:
+                - heading "Анатолий Разумовский" [level=3] [ref=e290]
+                - paragraph [ref=e291]: Бизнес-аналитик
+              - generic [ref=e292]:
+                - paragraph [ref=e293]: Окончил супер крутой вуз «Крутой ВУЗ им. Якубовича» по специальности супер крутого аналитика.
+                - paragraph [ref=e294]: 10 лет опыта работы в области страховых сервисов, успешные кейсы «Такой-то кейс», «Ещё кейс». Имеет опыт в работе с такими-то штуками и использовал такие-то инструменты.
+              - link "Публикации" [ref=e295] [cursor=pointer]:
+                - /url: /news.html
+                - text: Публикации
+                - img [ref=e296]
+          - article [ref=e299]:
+            - generic [ref=e300]:
+              - generic [ref=e301]:
+                - heading "Александр Семаков" [level=3] [ref=e302]
+                - paragraph [ref=e303]: Бизнес-аналитик
+              - generic [ref=e304]:
+                - paragraph [ref=e305]: 5 лет опыта работы в области страховых сервисов. Улучшал бизнес-процессы в «Такой-то компании» и «И такой компании».
+                - paragraph [ref=e306]: Диверсифицировал каналы сбыта и снизил стоимость привлечения клиента за счёт встраивания страхового продукта в CJM пользователя.
+              - link "Публикации" [ref=e307] [cursor=pointer]:
+                - /url: /news.html
+                - text: Публикации
+                - img [ref=e308]
+        - generic [ref=e310]: "06"
+        - generic [ref=e311]:
+          - button "Предыдущий слайд" [disabled] [ref=e312]:
+            - img [ref=e313]
+          - button "Следующий слайд" [ref=e315] [cursor=pointer]:
+            - img [ref=e316]
+    - region "Департаменты" [ref=e318]:
+      - generic [ref=e319]:
+        - heading "Департаменты" [level=2] [ref=e320]
+        - generic [ref=e321]: "07"
+        - generic [ref=e322]:
+          - generic [ref=e323]:
+            - button "Клиентский сервис и удержание" [ref=e324] [cursor=pointer]:
+              - text: Клиентский сервис и удержание
+              - img [ref=e325]
+            - generic [ref=e328]:
+              - heading "Инструменты" [level=3] [ref=e329]
+              - list [ref=e330]:
+                - listitem [ref=e331]: История обращений
+                - listitem [ref=e332]: Оценка удовлетворённости
+                - listitem [ref=e333]: Кампании по продлению
+          - generic [ref=e334]:
+            - button "Юридический департамент (вкл. регресс)" [ref=e335] [cursor=pointer]:
+              - text: Юридический департамент (вкл. регресс)
+              - img [ref=e336]
+            - generic [ref=e339]:
+              - heading "Инструменты" [level=3] [ref=e340]
+              - list [ref=e341]:
+                - listitem [ref=e342]: AI-анализ договоров
+                - listitem [ref=e343]: Автоматизация ответов
+                - listitem [ref=e344]: Прогноз эскалаций
+                - listitem [ref=e345]: Цифровое взыскание
+          - generic [ref=e346]:
+            - button "Андеррайтинг" [ref=e347] [cursor=pointer]:
+              - text: Андеррайтинг
+              - img [ref=e348]
+            - generic [ref=e351]:
+              - heading "Инструменты" [level=3] [ref=e352]
+              - list [ref=e353]:
+                - listitem [ref=e354]: Скоринг
+                - listitem [ref=e355]: Оценка рисков
+                - listitem [ref=e356]: Согласование условий
+          - generic [ref=e357]:
+            - button "Урегулирование убытков" [ref=e358] [cursor=pointer]:
+              - text: Урегулирование убытков
+              - img [ref=e359]
+            - generic [ref=e362]:
+              - heading "Инструменты" [level=3] [ref=e363]
+              - list [ref=e364]:
+                - listitem [ref=e365]: Ведение заявлений
+                - listitem [ref=e366]: Проверка документов
+                - listitem [ref=e367]: Контроль выплат
+          - generic [ref=e368]:
+            - button "Продажи (розница, B2B, агенты)" [ref=e369] [cursor=pointer]:
+              - text: Продажи (розница, B2B, агенты)
+              - img [ref=e370]
+            - generic [ref=e373]:
+              - heading "Инструменты" [level=3] [ref=e374]
+              - list [ref=e375]:
+                - listitem [ref=e376]: Кабинет агента
+                - listitem [ref=e377]: Воронка продаж
+                - listitem [ref=e378]: Расчёт комиссий
+          - generic [ref=e379]:
+            - button "Маркетинг" [ref=e380] [cursor=pointer]:
+              - text: Маркетинг
+              - img [ref=e381]
+            - generic [ref=e384]:
+              - heading "Инструменты" [level=3] [ref=e385]
+              - list [ref=e386]:
+                - listitem [ref=e387]: Сегментация аудитории
+                - listitem [ref=e388]: Аналитика кампаний
+                - listitem [ref=e389]: Модели удержания
+          - generic [ref=e390]:
+            - button "Продуктовый офис" [ref=e391] [cursor=pointer]:
+              - text: Продуктовый офис
+              - img [ref=e392]
+            - generic [ref=e395]:
+              - heading "Инструменты" [level=3] [ref=e396]
+              - list [ref=e397]:
+                - listitem [ref=e398]: Конструктор продуктов
+                - listitem [ref=e399]: Настройка тарифов
+                - listitem [ref=e400]: Аналитика портфеля
+          - generic [ref=e401]:
+            - button "Актуарная функция и риск-менеджмент" [ref=e402] [cursor=pointer]:
+              - text: Актуарная функция и риск-менеджмент
+              - img [ref=e403]
+            - generic [ref=e406]:
+              - heading "Инструменты" [level=3] [ref=e407]
+              - list [ref=e408]:
+                - listitem [ref=e409]: Модели убыточности
+                - listitem [ref=e410]: Сценарный анализ
+                - listitem [ref=e411]: Оценка резервов
+  - contentinfo [ref=e412]:
+    - region "Напишите нам" [ref=e413]:
+      - generic [ref=e414]:
+        - generic [ref=e415]:
+          - heading "Напишите нам" [level=2] [ref=e416]
+          - paragraph [ref=e417]: Оставьте нам ваши контактные данные для обратной связи, или задайте любой интересующий вас вопрос по бизнесу
+        - generic [ref=e418]:
+          - generic [ref=e419]:
+            - textbox "Ваше имя" [ref=e422]:
+              - /placeholder: Ваше имя*
+            - textbox "Телефон" [ref=e425]:
+              - /placeholder: телефон
+            - textbox "E-mail" [ref=e428]
+            - textbox "Ваше сообщение" [ref=e431]
+          - generic [ref=e432]:
+            - generic [ref=e433]:
+              - generic [ref=e435] [cursor=pointer]:
+                - checkbox "Нажимая на кнопку «Отправить», подтверждаю своё согласие с обработкой персональных данных" [ref=e436]
+                - generic [ref=e438]:
+                  - text: Нажимая на кнопку «Отправить», подтверждаю своё согласие с
+                  - strong [ref=e439]: обработкой персональных данных
+              - generic [ref=e441] [cursor=pointer]:
+                - checkbox "Нажимая на кнопку «Отправить», подтверждаю своё согласие на получение рассылок" [ref=e442]
+                - generic [ref=e444]: Нажимая на кнопку «Отправить», подтверждаю своё согласие на получение рассылок
+            - button "Отправить" [ref=e445] [cursor=pointer]:
+              - generic [ref=e446]: Отправить
+    - region "Контакты" [ref=e447]:
+      - generic [ref=e448]:
+        - heading "Контакты" [level=2] [ref=e449]
+        - generic [ref=e450]:
+          - generic [ref=e451]:
+            - paragraph [ref=e452]:
+              - text: "Юр. адрес:"
+              - text: 127576, г. Москва, ул. Илимская, д. 5, корп. 2
+            - generic [ref=e453]:
+              - paragraph [ref=e454]: "Фактический адрес:"
+              - list [ref=e455]:
+                - listitem [ref=e456]: "Москва, головной офис: 127576, г. Москва, ул. Илимская, д. 5, корп. 2"
+                - listitem [ref=e457]: "Санкт-Петербург: 191186, Санкт-Петербург, наб. канала Грибоедова, д. 5"
+                - listitem [ref=e458]: "Череповец: 162602, Череповец, Советский пр-т, 35"
+                - listitem [ref=e459]: "Казань: 420044, Казань, ул. Короленко, 28Б"
+                - listitem [ref=e460]: "Рыбинск: 152901, Рыбинск, ул. Бородулина, 6А"
+          - navigation "Разделы сайта" [ref=e461]:
+            - heading "компания" [level=3] [ref=e462]
+            - list [ref=e463]:
+              - listitem [ref=e464]:
+                - link "о компании" [ref=e465] [cursor=pointer]:
+                  - /url: /#about
+              - listitem [ref=e466]:
+                - link "направления" [ref=e467] [cursor=pointer]:
+                  - /url: "#insurance-directions"
+              - listitem [ref=e468]:
+                - link "карьера" [ref=e469] [cursor=pointer]:
+                  - /url: /career.html
+              - listitem [ref=e470]:
+                - link "портфолио" [ref=e471] [cursor=pointer]:
+                  - /url: "#insurance-portfolio"
+              - listitem [ref=e472]:
+                - link "блог" [ref=e473] [cursor=pointer]:
+                  - /url: /news.html
+            - list [ref=e474]:
+              - listitem [ref=e475]:
+                - link "услуги" [ref=e476] [cursor=pointer]:
+                  - /url: /#services
+              - listitem [ref=e477]:
+                - link "решения" [ref=e478] [cursor=pointer]:
+                  - /url: "#insurance-directions"
+              - listitem [ref=e479]:
+                - link "команда" [ref=e480] [cursor=pointer]:
+                  - /url: "#insurance-team"
+              - listitem [ref=e481]:
+                - link "biv-платформа" [ref=e482] [cursor=pointer]:
+                  - /url: "#insurance-platform"
+              - listitem [ref=e483]:
+                - link "клиенты" [ref=e484] [cursor=pointer]:
+                  - /url: /#clients
+            - list [ref=e485]:
+              - listitem [ref=e486]:
+                - link "наш опыт" [ref=e487] [cursor=pointer]:
+                  - /url: "#insurance-portfolio"
+              - listitem [ref=e488]:
+                - link "технологии" [ref=e489] [cursor=pointer]:
+                  - /url: /#technologies
+              - listitem [ref=e490]:
+                - link "новости" [ref=e491] [cursor=pointer]:
+                  - /url: /news.html
+            - generic [ref=e492]:
+              - heading "документы" [level=3] [ref=e493]
+              - list [ref=e494]:
+                - listitem [ref=e495]: политика конфиденциальности
+                - listitem [ref=e496]:
+                  - link "деятельность BIV в области ИТ" [ref=e497] [cursor=pointer]:
+                    - /url: "#insurance-company"
+        - generic [ref=e498]:
+          - paragraph [ref=e499]: 2026, BIV
+          - generic [ref=e500]:
+            - paragraph [ref=e501]: "Основной код ОКВЭД: 62.0 (Разработка компьютерного программного обеспечения, консультационные услуги в данной области и другие сопутствующие услуги)."
+            - paragraph [ref=e502]:
+              - text: "Стоимость услуг по разработке ПО на заказ зависит от конкретных требований. Для получения информации о стоимости свяжитесь с нами по почте:"
+              - link "info@bivgroup.ru" [ref=e503] [cursor=pointer]:
+                - /url: mailto:info@bivgroup.ru
+              - text: .
+            - paragraph [ref=e504]:
+              - text: "Номер в Едином Реестре российского ПО: 19858. Для получения доступа к платформе и руководствам свяжитесь с нами по почте:"
+              - link "info@bivgroup.ru" [ref=e505] [cursor=pointer]:
+                - /url: mailto:info@bivgroup.ru
+              - text: .
+          - generic [ref=e506]:
+            - link "BIV — главная":
+              - /url: /
+            - paragraph [ref=e507]:
+              - text: "Информация о компании:"
+              - text: "ОГРН: 1107746323552"
+              - text: "ИНН / КПП: 7726651929 / 771501001"
+              - text: ООО «БИАЙВИ»
+  - img

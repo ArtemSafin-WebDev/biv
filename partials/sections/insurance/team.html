@@ -1,0 +1,16 @@
+<section class="insurance-team insurance-slider" id="insurance-team" aria-labelledby="insurance-team-title">
+    <div class="container insurance-slider__layout">
+        <h2 class="insurance-heading" id="insurance-team-title">Команда <br class="insurance-team__break">по страхованию</h2>
+        <div class="swiper insurance-slider__viewport" id="insurance-team-track">
+            <div class="swiper-wrapper">
+                {{#each team}}
+                    <div class="swiper-slide">
+                        {{> components/cards/insurance-team-card }}
+                    </div>
+                {{/each}}
+            </div>
+        </div>
+        <span class="insurance-number insurance-slider__number" aria-hidden="true">06</span>
+        {{> sections/insurance/slider-arrows track="insurance-team-track" icons="team" }}
+    </div>
+</section>

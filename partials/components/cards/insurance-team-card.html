@@ -1,0 +1,17 @@
+<article class="insurance-team-card">
+    <img class="insurance-team-card__photo insurance-team-card__photo--{{id}}"
+        src="/images/insurance/team/{{id}}.webp" alt="" loading="lazy">
+    <div class="insurance-team-card__body">
+        <div class="insurance-team-card__name">
+            <h3>{{name}}</h3>
+            <p>{{role}}</p>
+        </div>
+        <div class="insurance-team-card__bio">
+            {{#each paragraphs}}<p>{{this}}</p>{{/each}}
+        </div>
+        <a class="insurance-anchor" href="/news.html">
+            Публикации
+            <svg aria-hidden="true"><use href="#insurance/insurance-anchor"></use></svg>
+        </a>
+    </div>
+</article>

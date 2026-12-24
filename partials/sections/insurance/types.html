@@ -1,0 +1,47 @@
+<section class="insurance-types" id="insurance-types" aria-labelledby="insurance-types-title">
+    <div class="container insurance-types__layout">
+        <h2 class="insurance-heading insurance-types__heading" id="insurance-types-title">Типы страхования</h2>
+        <span class="insurance-number insurance-types__number" aria-hidden="true">02</span>
+        <div class="insurance-types__content" data-insurance-tabs>
+            <div class="insurance-types__categories" role="tablist" aria-labelledby="insurance-types-title">
+                {{#each categories}}
+                    <button class="insurance-types__category{{#if @first}} active{{/if}}" type="button" role="tab"
+                        id="insurance-category-{{id}}" aria-controls="insurance-category-panel-{{id}}"
+                        aria-selected="{{#if @first}}true{{else}}false{{/if}}"{{#unless @first}} tabindex="-1"{{/unless}}
+                        data-insurance-tab><span class="insurance-control__label">{{title}}</span></button>
+                {{/each}}
+            </div>
+            {{#each categories}}
+                <div id="insurance-category-panel-{{id}}" role="tabpanel" aria-labelledby="insurance-category-{{id}}"
+                    data-insurance-panel{{#unless @first}} hidden{{/unless}}>
+                    <div class="insurance-types__group" data-insurance-tabs data-insurance-type-tabs>
+                        <div class="insurance-types__options" role="tablist" aria-orientation="vertical" aria-label="{{title}}">
+                            {{#each types}}
+                                <button class="insurance-types__option{{#if @first}} active{{/if}}" type="button"
+                                    role="tab" id="insurance-type-{{id}}" aria-controls="insurance-type-panel-{{id}}"
+                                    aria-selected="{{#if @first}}true{{else}}false{{/if}}"{{#unless @first}} tabindex="-1"{{/unless}}
+                                    style="--type-index: {{@index}}" data-insurance-tab>
+                                    <span class="insurance-control__label">{{title}}</span>
+                                    <svg aria-hidden="true" class="insurance-types__option-icon{{#if mobileIcon}} insurance-types__option-icon--desktop{{/if}}"><use href="#insurance/insurance-{{icon}}"></use></svg>
+                                    {{#if mobileIcon}}
+                                        <svg aria-hidden="true" class="insurance-types__option-icon insurance-types__option-icon--mobile"><use href="#insurance/insurance-{{mobileIcon}}"></use></svg>
+                                    {{/if}}
+                                    <svg aria-hidden="true" class="insurance-types__option-arrow"><use href="#insurance/insurance-type-arrow"></use></svg>
+                                </button>
+                            {{/each}}
+                        </div>
+                        {{#each types}}
+                            <div class="insurance-types__panel" id="insurance-type-panel-{{id}}" role="tabpanel"
+                                aria-labelledby="insurance-type-{{id}}" style="--type-index: {{@index}}"
+                                data-insurance-panel{{#unless @first}} hidden inert{{/unless}}>
+                                <div class="insurance-types__panel-inner">
+                                    {{> components/cards/insurance-type-card }}
+                                </div>
+                            </div>
+                        {{/each}}
+                    </div>
+                </div>
+            {{/each}}
+        </div>
+    </div>
+</section>

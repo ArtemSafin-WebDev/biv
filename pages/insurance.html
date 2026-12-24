@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  {{> layout/meta }}
+  <link rel="icon" href="/images/shared/logo.webp" type="image/webp">
+</head>
+
+<body class="insurance-page">
+  {{> layout/header }}
+  <main class="page-main">
+    {{> sections/insurance/hero }}
+    {{> sections/insurance/types }}
+    {{> sections/insurance/marquee }}
+    {{> sections/insurance/platform }}
+    {{> sections/insurance/accordion id="insurance-directions" title="Направления" number="04" items=directions }}
+    {{> sections/insurance/portfolio }}
+    {{> sections/insurance/team }}
+    {{> sections/insurance/accordion id="insurance-departments" title="Департаменты" number="07" items=departments }}
+  </main>
+  {{> layout/insurance-footer }}
+
+  <script type="module" src="/src/js/main.ts"></script>
+</body>
+
+</html>

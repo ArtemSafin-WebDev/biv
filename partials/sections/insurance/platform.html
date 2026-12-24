@@ -1,0 +1,16 @@
+<section class="insurance-platform insurance-slider" id="insurance-platform" aria-labelledby="insurance-platform-title">
+    <div class="container insurance-slider__layout">
+        <h2 class="insurance-heading" id="insurance-platform-title">Ядро страховой платформы (Core Insurance System)</h2>
+        <div class="swiper insurance-slider__viewport" id="insurance-platform-track">
+            <div class="swiper-wrapper">
+                {{#each platformCards}}
+                    <div class="swiper-slide">
+                        {{> components/cards/insurance-platform-card }}
+                    </div>
+                {{/each}}
+            </div>
+        </div>
+        <span class="insurance-number insurance-slider__number" aria-hidden="true">03</span>
+        {{> sections/insurance/slider-arrows track="insurance-platform-track" icons="slider" }}
+    </div>
+</section>

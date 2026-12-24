@@ -1,0 +1,14 @@
+<section class="insurance-portfolio" id="insurance-portfolio" aria-labelledby="insurance-portfolio-title">
+    <div class="container insurance-portfolio__layout">
+        <div class="insurance-portfolio__header">
+            <h2 class="insurance-heading" id="insurance-portfolio-title">Портфолио</h2>
+            <a href="/cases-catalog.html" class="insurance-button insurance-button--outline"><span class="insurance-control__label">Больше проектов</span></a>
+        </div>
+        <ul class="insurance-portfolio__cards">
+            {{#each portfolio}}
+                <li>{{> components/cards/insurance-portfolio-card }}</li>
+            {{/each}}
+        </ul>
+        <span class="insurance-number insurance-portfolio__number" aria-hidden="true">05</span>
+    </div>
+</section>

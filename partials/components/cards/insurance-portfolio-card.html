@@ -1,0 +1,24 @@
+<a href="{{href}}" class="insurance-portfolio-card insurance-portfolio-card--{{id}}">
+    {{#if vectorMark}}
+        <svg class="insurance-portfolio-card__pattern" viewBox="0 0 385 385" aria-hidden="true">
+            <use href="#insurance/insurance-portfolio-{{id}}-pattern"></use>
+        </svg>
+    {{else}}
+        <img class="insurance-portfolio-card__pattern" src="/images/insurance/portfolio/{{id}}-pattern.webp" alt="" loading="lazy">
+    {{/if}}
+    <div class="insurance-portfolio-card__top">
+        <span class="insurance-number" aria-hidden="true">{{number}}</span>
+        {{#if vectorMark}}
+            <svg class="insurance-portfolio-card__mark" viewBox="0 0 40 40" aria-hidden="true">
+                <use href="#insurance/insurance-portfolio-{{id}}-mark" x="{{vectorMark.x}}"
+                    width="{{vectorMark.size}}" height="{{vectorMark.size}}"></use>
+            </svg>
+        {{else}}
+            <img class="insurance-portfolio-card__mark" src="/images/insurance/portfolio/{{id}}-mark.webp" alt="" loading="lazy">
+        {{/if}}
+    </div>
+    <div class="insurance-portfolio-card__body">
+        <h3>{{title}}</h3>
+        <p>{{description}}</p>
+    </div>
+</a>

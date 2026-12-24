@@ -1,0 +1,19 @@
+<div class="insurance-type-card">
+    <svg class="insurance-type-card__icon" aria-hidden="true"><use href="#insurance/insurance-{{icon}}"></use></svg>
+    <div class="insurance-type-card__content" data-insurance-tabs>
+        <h3 class="insurance-type-card__title" id="insurance-type-title-{{id}}">{{title}}</h3>
+        <div class="insurance-type-card__tags" role="tablist" aria-labelledby="insurance-type-title-{{id}}">
+            {{#each tags}}
+                <button class="insurance-pill{{#if active}} active{{/if}}" type="button" role="tab"
+                    id="insurance-tag-{{../id}}-{{@index}}" aria-controls="insurance-tag-panel-{{../id}}-{{@index}}"
+                    aria-selected="{{#if active}}true{{else}}false{{/if}}"{{#unless active}} tabindex="-1"{{/unless}}
+                    data-insurance-tab>{{label}}</button>
+            {{/each}}
+        </div>
+        {{#each tags}}
+            <p class="insurance-type-card__description" id="insurance-tag-panel-{{../id}}-{{@index}}" role="tabpanel"
+                aria-labelledby="insurance-tag-{{../id}}-{{@index}}" tabindex="0"
+                data-insurance-panel{{#unless active}} hidden{{/unless}}>{{text}}</p>
+        {{/each}}
+    </div>
+</div>

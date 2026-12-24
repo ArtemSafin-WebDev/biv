@@ -26,7 +26,7 @@
 
         <ul class="cases-catalog__list">
             {{#each casesList}}
-                <li class="cases-catalog__item">
+                <li class="cases-catalog__item"{{#if id}} id="{{id}}"{{/if}}>
                     {{> components/cards/cases-catalog-card }}
                 </li>
             {{/each}}

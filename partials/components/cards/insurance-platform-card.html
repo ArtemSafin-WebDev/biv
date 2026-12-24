@@ -1,0 +1,22 @@
+<article class="insurance-platform-card">
+    <span class="insurance-number" aria-hidden="true">{{number}}</span>
+    <div class="insurance-platform-card__body">
+        <h3>{{title}}</h3>
+        <div class="insurance-platform-card__text">
+            {{#each paragraphs}}
+                <p>{{this}}</p>
+            {{/each}}
+            {{#if client}}
+                <p class="insurance-platform-card__client"><strong>{{client}}</strong><br>{{note}}</p>
+            {{/if}}
+            {{#each paragraphsAfter}}
+                <p>{{this}}</p>
+            {{/each}}
+        </div>
+        <ul class="insurance-platform-card__tags">
+            {{#each tags}}
+                <li class="insurance-pill"><span class="insurance-control__label">{{this}}</span></li>
+            {{/each}}
+        </ul>
+    </div>
+</article>

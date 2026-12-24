@@ -8,6 +8,7 @@ interface TabsSelectors {
 
 interface TabsOptions {
   selectors: TabsSelectors;
+  initialIndex?: number;
   onTabChange?: (
     oldItem: HTMLElement | null,
     newItem: HTMLElement,
@@ -31,7 +32,7 @@ class Tabs extends Component {
     this.btns = this.queryOwn<HTMLButtonElement>(btnSelector);
     this.items = this.queryOwn<HTMLElement>(itemSelector);
 
-    this.setActive(0);
+    this.setActive(options.initialIndex ?? 0);
 
     this.btns.forEach((btn) => {
       btn.addEventListener("click", this.handleClick);
@@ -48,10 +49,13 @@ class Tabs extends Component {
     const button = event.currentTarget as HTMLButtonElement;
     if (button.getAttribute("role") !== "tab") return;
     const current = this.btns.indexOf(button);
+    const vertical = button.closest('[role="tablist"]')?.getAttribute("aria-orientation") === "vertical";
+    const nextKey = vertical ? "ArrowDown" : "ArrowRight";
+    const previousKey = vertical ? "ArrowUp" : "ArrowLeft";
     let index: number;
     switch (event.key) {
-      case "ArrowRight": index = (current + 1) % this.btns.length; break;
-      case "ArrowLeft": index = (current - 1 + this.btns.length) % this.btns.length; break;
+      case nextKey: index = (current + 1) % this.btns.length; break;
+      case previousKey: index = (current - 1 + this.btns.length) % this.btns.length; break;
       case "Home": index = 0; break;
       case "End": index = this.btns.length - 1; break;
       default: return;

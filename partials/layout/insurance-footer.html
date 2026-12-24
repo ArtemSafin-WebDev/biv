@@ -1,0 +1,102 @@
+<footer class="insurance-footer">
+    <section class="insurance-contact" id="insurance-contact" aria-labelledby="insurance-contact-title">
+        <div class="container insurance-contact__layout">
+            <div class="insurance-contact__intro">
+                <h2 class="insurance-heading" id="insurance-contact-title">Напишите нам</h2>
+                <p>Оставьте нам ваши контактные данные для обратной связи, или задайте любой интересующий вас вопрос по бизнесу</p>
+            </div>
+            <form action="/" method="POST" class="insurance-contact__form js-form">
+                <div class="insurance-contact__fields">
+                    <div class="insurance-contact__field">
+                        <div>
+                            <input type="text" name="your-name" placeholder="Ваше имя*" aria-label="Ваше имя"
+                                autocomplete="name" required>
+                        </div>
+                    </div>
+                    <div class="insurance-contact__field">
+                        <div>
+                            <input type="tel" name="your-phone" placeholder="телефон" aria-label="Телефон" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="insurance-contact__field">
+                        <div>
+                            <input type="email" name="your-email" placeholder="E-mail" aria-label="E-mail" autocomplete="email">
+                        </div>
+                    </div>
+                    <div class="insurance-contact__field">
+                        <div>
+                            <textarea name="your-comment" placeholder="Ваше сообщение" aria-label="Ваше сообщение" rows="3"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="insurance-contact__submit">
+                    <div class="insurance-contact__consents">
+                        <div>
+                            <label class="insurance-contact__consent">
+                                <input class="insurance-contact__consent-input" type="checkbox" name="policy" value="Y" required>
+                                <span class="insurance-contact__consent-mark" aria-hidden="true"></span>
+                                <span class="insurance-contact__consent-text">Нажимая на кнопку «Отправить», подтверждаю своё согласие с <strong>обработкой персональных данных</strong></span>
+                            </label>
+                        </div>
+                        <div>
+                            <label class="insurance-contact__consent">
+                                <input class="insurance-contact__consent-input" type="checkbox" name="newsletter" value="Y">
+                                <span class="insurance-contact__consent-mark" aria-hidden="true"></span>
+                                <span class="insurance-contact__consent-text">Нажимая на кнопку «Отправить», подтверждаю своё согласие на получение рассылок</span>
+                            </label>
+                        </div>
+                    </div>
+                    <button class="insurance-button" type="submit"><span class="insurance-control__label">Отправить</span></button>
+                </div>
+                <p class="insurance-contact__success" role="status">Сообщение отправлено</p>
+            </form>
+        </div>
+    </section>
+    <section class="insurance-contacts" id="insurance-contacts" aria-labelledby="insurance-contacts-title">
+        <div class="container insurance-contacts__layout">
+            <h2 class="insurance-heading" id="insurance-contacts-title">Контакты</h2>
+            <div class="insurance-contacts__main">
+                <address class="insurance-contacts__address">
+                    <p>Юр. адрес:<br>127576, г. Москва, ул. Илимская, д. 5, корп. 2</p>
+                    <div>
+                        <p>Фактический адрес:</p>
+                        <ul>
+                            <li>Москва, головной офис: 127576, г. Москва, ул. Илимская, д. 5, корп. 2</li>
+                            <li>Санкт-Петербург: 191186, Санкт-Петербург, наб. канала Грибоедова, д. 5</li>
+                            <li>Череповец: 162602, Череповец, Советский пр-т, 35</li>
+                            <li>Казань: 420044, Казань, ул. Короленко, 28Б</li>
+                            <li>Рыбинск: 152901, Рыбинск, ул. Бородулина, 6А</li>
+                        </ul>
+                    </div>
+                </address>
+                <nav class="insurance-contacts__nav" aria-label="Разделы сайта">
+                    <h3 class="insurance-contacts__company-title">компания</h3>
+                    {{#each footerLinks}}
+                        <ul>
+                            {{#each this}}<li><a href="{{href}}">{{title}}</a></li>{{/each}}
+                        </ul>
+                    {{/each}}
+                    <div class="insurance-contacts__documents">
+                        <h3>документы</h3>
+                        <ul>
+                            <li>политика конфиденциальности</li>
+                            <li><a href="#insurance-company">деятельность BIV в области ИТ</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="insurance-contacts__legal" id="insurance-company">
+                <p class="insurance-contacts__copy">2026, BIV</p>
+                <div class="insurance-contacts__activity">
+                    <p>Основной код ОКВЭД: 62.0 (Разработка компьютерного программного обеспечения, консультационные услуги в данной области и другие сопутствующие услуги).</p>
+                    <p>Стоимость услуг по разработке ПО на заказ зависит от конкретных требований. Для получения информации о стоимости свяжитесь с нами по почте: <a href="mailto:info@bivgroup.ru">info@bivgroup.ru</a>.</p>
+                    <p>Номер в Едином Реестре российского ПО: 19858. Для получения доступа к платформе и руководствам свяжитесь с нами по почте: <a href="mailto:info@bivgroup.ru">info@bivgroup.ru</a>.</p>
+                </div>
+                <div class="insurance-contacts__requisites">
+                    <a href="/" aria-label="BIV — главная"><img src="/images/insurance/footer/logo.webp" alt="" loading="lazy"></a>
+                    <p>Информация о компании:<br>ОГРН: 1107746323552<br>ИНН / КПП: 7726651929 / 771501001<br>ООО «БИАЙВИ»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</footer>

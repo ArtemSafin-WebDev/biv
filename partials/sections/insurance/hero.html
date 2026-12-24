@@ -1,0 +1,29 @@
+<section class="insurance-hero" aria-labelledby="insurance-title">
+    <div class="container insurance-hero__layout">
+        <span class="insurance-number insurance-hero__number" aria-hidden="true">01</span>
+        <div class="insurance-hero__intro">
+            <svg aria-hidden="true"><use href="#insurance/insurance-hero"></use></svg>
+            <h1 class="insurance-heading" id="insurance-title">Ускоряем рост страховых компаний через технологии</h1>
+            <a class="insurance-button" href="#insurance-types"><span class="insurance-control__label">Узнать больше</span></a>
+        </div>
+        <ul class="insurance-hero__stats">
+            {{#each heroStats}}
+                <li class="insurance-hero__stat">
+                    <svg aria-hidden="true"><use href="#insurance/insurance-{{icon}}"></use></svg>
+                    <div>
+                        <p>{{number}}</p>
+                        <span>{{label}}</span>
+                    </div>
+                </li>
+            {{/each}}
+        </ul>
+        <nav class="insurance-hero__links" aria-label="На странице">
+            {{#each heroLinks}}
+                <a class="insurance-anchor" href="{{href}}">
+                    {{title}}
+                    <svg aria-hidden="true"><use href="#insurance/insurance-anchor"></use></svg>
+                </a>
+            {{/each}}
+        </nav>
+    </div>
+</section>

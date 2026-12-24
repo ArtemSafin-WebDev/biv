@@ -1,0 +1,8 @@
+<ul class="insurance-marquee__items"{{#if duplicate}} aria-hidden="true"{{/if}}>
+    {{#each marquee}}
+        <li>
+            <svg aria-hidden="true"><use href="#insurance/insurance-{{icon}}"></use></svg>
+            {{title}}
+        </li>
+    {{/each}}
+</ul>

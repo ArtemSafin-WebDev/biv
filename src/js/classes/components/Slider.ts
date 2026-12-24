@@ -1,5 +1,5 @@
 import Swiper from "swiper";
-import { Navigation, EffectFade } from "swiper/modules";
+import { Navigation, EffectFade, Grid } from "swiper/modules";
 import { SwiperOptions } from "swiper/types";
 import { MOBILE_BREAKPOINT } from "../../constants/breakpoints";
 import Component from "../Component";
@@ -27,7 +27,8 @@ type SliderOptions = {
   prevArrow?: string | HTMLButtonElement;
   nextArrow?: string | HTMLButtonElement;
   onSlideChange?: (swiper: Swiper) => void;
-} & SliderAutoHeightOptions &
+} & Pick<SwiperOptions, "breakpoints" | "grid" | "initialSlide" | "setWrapperSize"> &
+  SliderAutoHeightOptions &
   SliderFadeEffectOptions &
   SliderResponsiveOptions;
 
@@ -59,15 +60,19 @@ export default class Slider extends Component {
       ...this.options,
     } as SliderOptions;
     this.swiperOptions = {
-      modules: [Navigation, EffectFade],
+      modules: [Navigation, EffectFade, ...(mergedOptions.grid ? [Grid] : [])],
       effect: mergedOptions.effect,
       fadeEffect: {
         crossFade: mergedOptions.crossFade,
       },
       autoHeight: mergedOptions.autoHeight,
+      initialSlide: mergedOptions.initialSlide ?? 0,
       slidesPerView: mergedOptions.slidesPerView,
       speed: mergedOptions.speed,
       spaceBetween: mergedOptions.spaceBetween,
+      breakpoints: mergedOptions.breakpoints,
+      grid: mergedOptions.grid,
+      setWrapperSize: mergedOptions.setWrapperSize,
       nested: mergedOptions.nested,
       longSwipesRatio: mergedOptions.longSwipesRatio,
       navigation: {
